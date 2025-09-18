@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - PinkBlue Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="admin.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">📚 BSS<span> Library</span> Systeam</div>
+    </header>
+
+    <main class="container">
+        <div class="admin-grid">
+            <!-- จัดการหนังสือ -->
+            <div class="card">
+                <h3>เพิ่มหนังสือ</h3>
+                <label>ชื่อหนังสือ</label>
+                <input id="bookTitle" placeholder="กรอกชื่อหนังสือ">
+
+                <label>หมวดหมู่</label>
+                <input id="bookCategory" placeholder="กรอกหมวดหมู่">
+
+                <label>คำอธิบาย</label>
+                <textarea id="bookDesc" placeholder="คำอธิบายสั้นๆ"></textarea>
+
+                <label>รูปปก (URL)</label>
+                <input id="bookCover" placeholder="เช่น 1.png หรือ https://...">
+
+                <button class="primary" onclick="addBook()">+ เพิ่มหนังสือ</button>
+            </div>
+
+            <!-- ประวัติการยืม -->
+            <div class="card">
+                <h3>📖 ประวัติการยืม</h3>
+                <div id="borrowList" class="list"></div>
+            </div>
+        </div>
+
+        <!-- รายการหนังสือทั้งหมด -->
+        <section class="card" style="margin-top:1rem">
+            <h3>📚 หนังสือทั้งหมด</h3>
+            <div id="bookList" class="list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        © 2025 PinkBlue Library Admin
+    </footer>
+</body>
+
+</html>
